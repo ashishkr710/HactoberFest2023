@@ -6,10 +6,10 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "install-server": "cd server && npm install",
-    "start-server": "cd server && node server.js",
+    "start-server": "node init && cd server && node server.js",
     "install-client": "cd client && npm install",
-    "build-client": "cd client && npm run build",
-    "start-client": "cd client && npm run start"
+    "build-client": "node init && cd client && npm run build",
+    "start-client": "node init && cd client && npm run start"
   },
   "keywords": [],
   "author": "",
